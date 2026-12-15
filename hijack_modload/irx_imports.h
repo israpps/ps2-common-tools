@@ -1,0 +1,7 @@
+#include "ioman.h"
+#include "stdio.h"
+#include "sysclib.h"
+#include "modload.h"
+#include "loadcore.h"
+#include "sysmem.h"
+#include "intrman.h"
